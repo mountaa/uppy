@@ -1,5 +1,12 @@
 # uppy
 
+## 6.0.10
+
+### Patch Changes
+
+- Updated dependencies [5e863dd]
+  - @uppy/transloadit@6.2.0
+
 ## 6.0.9
 
 ### Patch Changes
